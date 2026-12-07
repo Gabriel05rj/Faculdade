@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elo-Sangue | Hemocentros</title>
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+  <link href="/src/output.css" rel="stylesheet">
+</head>
+<body class="bg-[#F9ECE5]">
+
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <a href="/index.html" class="flex items-center gap-2 text-2xl font-bold text-[#D70F0F]">
+        <img src="/img/logo_elo_sangue_sem_fundo.png" alt="Logo Elo-Sangue" class="h-8 w-auto">
+        <span>Elo-Sangue</span>
+      </a>
+
+      <ul class="text-2xl hidden md:flex items-center gap-8 text-black font-medium">
+        <li><a href="/index.html" class="hover:text-[#D70F0F] transition">Início</a></li>
+        <li><a href="/hemocentros/hemocentros (1).html" aria-current="page" class="aria-[current=page]:text-[#D70F0F] border-b-2 border-[#D70F0F] pb-1 transition">Hemocentros</a></li>
+        <li><a href="/agendamento/agendar.html" class="hover:text-[#D70F0F] transition">Doar</a></li>
+        <li><a href="#" class="hover:text-[#D70F0F] transition">Dúvidas</a></li>
+      </ul>
+
+      <a href="#" class="hidden md:inline-block bg-[#D70F0F] text-white px-5 py-2 rounded-lg hover:bg-[#7d000c] transition">
+        Entrar
+      </a>
+
+      <button id="menu-btn" class="md:hidden text-black" aria-label="Abrir menu">
+        <svg id="icon-open" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="text-xl hidden md:hidden border-t border-gray-200 bg-white">
+      <ul class="flex flex-col px-4 py-3 gap-1 text-gray-700 font-medium">
+        <li><a href="/index.html" class="block py-2 hover:text-[#D70F0F]">Início</a></li>
+        <li><a href="/agendamento/agendar.html" class="block py-2 hover:text-[#D70F0F]">Doar</a></li>
+        <li><a href="/hemocentros/hemocentros (1).html" class="block py-2 text-[#D70F0F] font-semibold">Hemocentros</a></li>
+        <li><a href="#" class="block py-2 hover:text-[#D70F0F]">Dúvidas</a></li>
+        <li><a href="/Login/index.html" class="block mt-2 text-center bg-[#D70F0F] text-white py-2 rounded-lg hover:bg-[#7d000c]">Entrar</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-8 space-y-8">
+
+    <h1 class="text-2xl md:text-3xl font-bold">Hemocentros</h1>
+
+    <!-- Busca -->
+    <div class="flex items-center gap-3 bg-white border border-gray-200 rounded-2xl px-5 py-4 focus-within:ring-2 focus-within:ring-[#D70F0F]">
+      <svg class="w-6 h-6 shrink-0 text-gray-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" placeholder="Buscar hemocentros, bairros, cidades..." class="w-full bg-transparent text-base md:text-xl focus:outline-none" />
+    </div>
+
+    <!-- Mapa -->
+    <iframe title="Mapa dos hemocentros" loading="lazy"
+      class="w-full h-56 md:h-96 rounded-2xl border border-gray-200"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-43.30%2C-23.02%2C-43.12%2C-22.88&layer=mapnik"></iframe>
+
+    <!-- Lista -->
+   <section class="mt-1 min-w-0 lg:mt-3">
+                <div class="mb-2 flex items-center justify-between">
+                    <h2 class="text-sm font-bold sm:text-base lg:text-lg">Locais próximos de você</h2>
+                    <button class="flex items-center gap-2 text-xs hover:text-[#c8101e] sm:text-sm lg:text-base">
+                        Ver todos
+                        <span class="text-xl leading-none">➜</span>
+                    </button>
+                </div>
+
+                <!-- Card 1 -->
+                <article class="mt-2 flex min-h-[130px] w-full items-center gap-2 rounded-xl border border-[#d6d0cc] bg-white p-3 sm:gap-3 lg:mt-3 lg:min-h-[150px] lg:gap-5 lg:p-4">
+                    <img src="/img/Rectangle 83.png" alt="Hemocentro Vida Plena" class="h-[76px] w-[76px] shrink-0 rounded-sm object-cover sm:h-[88px] sm:w-[100px] lg:h-[112px] lg:w-[150px]">
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-xs font-semibold sm:text-sm lg:text-base">Hemocentro Vida Plena</h3>
+                        <div class="mt-1 flex items-center gap-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="#c8101e" stroke="#c8101e" stroke-width="1.5" class="shrink-0" aria-hidden="true">
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="2.5" fill="white" stroke="white"/>
+                            </svg>
+                            <p class="text-[11px] leading-tight sm:text-xs lg:text-sm">Rua Frei Caneca, 8 - Centro - RJ</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between gap-1">
+                            <div class="flex min-w-0 items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#c8101e" class="shrink-0" aria-hidden="true"><path d="M2 21 23 12 2 3l4 9-4 9Z"/></svg>
+                                <span class="whitespace-nowrap text-[11px] sm:text-xs lg:text-sm">2,5Km de você</span>
+                            </div>
+                            <a href="/estoque/estoque (1).html" class="shrink-0 rounded-full bg-[#e51b23] px-3 py-2 text-[11px] text-white transition-colors duration-300 hover:bg-[#BE1214] active:bg-[#BE1214] sm:px-4 sm:text-xs lg:px-5 lg:py-2.5 lg:text-sm">Ver detalhes</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="mt-2 flex min-h-[130px] w-full items-center gap-2 rounded-xl border border-[#d6d0cc] bg-white p-3 sm:gap-3 lg:mt-3 lg:min-h-[150px] lg:gap-5 lg:p-4">
+                    <img src="/img/Hemo2.png" alt="Hemocentro Vida Plena" class="h-[76px] w-[76px] shrink-0 rounded-sm object-cover sm:h-[88px] sm:w-[100px] lg:h-[112px] lg:w-[150px]">
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-xs font-semibold sm:text-sm lg:text-base">Hemocentro zona Oeste</h3>
+                        <div class="mt-1 flex items-center gap-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="#c8101e" stroke="#c8101e" stroke-width="1.5" class="shrink-0" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5" fill="white" stroke="white"/></svg>
+                            <p class="text-[11px] leading-tight sm:text-xs lg:text-sm">Av. Santa Cruz, 1.250 - Bangu - RJ</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between gap-1">
+                            <div class="flex min-w-0 items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#c8101e" class="shrink-0" aria-hidden="true"><path d="M2 21 23 12 2 3l4 9-4 9Z"/></svg>
+                                <span class="whitespace-nowrap text-[11px] sm:text-xs lg:text-sm">4,5Km de você</span>
+                            </div>
+                            <button class="shrink-0 rounded-full bg-[#e51b23] px-3 py-2 text-[11px] text-white transition-colors duration-300 hover:bg-[#BE1214] active:bg-[#BE1214] sm:px-4 sm:text-xs lg:px-5 lg:py-2.5 lg:text-sm">Ver detalhes</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="mt-2 flex min-h-[130px] w-full items-center gap-2 rounded-xl border border-[#d6d0cc] bg-white p-3 sm:gap-3 lg:mt-3 lg:min-h-[150px] lg:gap-5 lg:p-4">
+                    <img src="/img/hemo3.png" alt="Hemocentro Vida Plena" class="h-[76px] w-[76px] shrink-0 rounded-sm object-cover sm:h-[88px] sm:w-[100px] lg:h-[112px] lg:w-[150px]">
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-xs font-semibold sm:text-sm lg:text-base">Hemocentro zona sul</h3>
+                        <div class="mt-1 flex items-center gap-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="#c8101e" stroke="#c8101e" stroke-width="1.5" class="shrink-0" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5" fill="white" stroke="white"/></svg>
+                            <p class="text-[11px] leading-tight sm:text-xs lg:text-sm">Rua Jardim Botânico, 520 - Jardim Botânico,RJ</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between gap-1">
+                            <div class="flex min-w-0 items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#c8101e" class="shrink-0" aria-hidden="true"><path d="M2 21 23 12 2 3l4 9-4 9Z"/></svg>
+                                <span class="whitespace-nowrap text-[11px] sm:text-xs lg:text-sm">6,3Km de você</span>
+                            </div>
+                            <button class="shrink-0 rounded-full bg-[#e51b23] px-3 py-2 text-[11px] text-white transition-colors duration-300 hover:bg-[#BE1214] active:bg-[#BE1214] sm:px-4 sm:text-xs lg:px-5 lg:py-2.5 lg:text-sm">Ver detalhes</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="mt-2 flex min-h-[130px] w-full items-center gap-2 rounded-xl border border-[#d6d0cc] bg-white p-3 sm:gap-3 lg:mt-3 lg:min-h-[150px] lg:gap-5 lg:p-4">
+                    <img src="/img/hemo4.png" alt="Hemocentro Vida Plena" class="h-[76px] w-[76px] shrink-0 rounded-sm object-cover sm:h-[88px] sm:w-[100px] lg:h-[112px] lg:w-[150px]">
+                    <div class="min-w-0 flex-1">
+                        <h3 class="text-xs font-semibold sm:text-sm lg:text-base">Hospital Horizonte vida</h3>
+                        <div class="mt-1 flex items-center gap-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="#c8101e" stroke="#c8101e" stroke-width="1.5" class="shrink-0" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5" fill="white" stroke="white"/></svg>
+                            <p class="text-[11px] leading-tight sm:text-xs lg:text-sm">Av. das Américas, 3.850 - Barra da Tijuca, RJ</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between gap-1">
+                            <div class="flex min-w-0 items-center gap-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#c8101e" class="shrink-0" aria-hidden="true"><path d="M2 21 23 12 2 3l4 9-4 9Z"/></svg>
+                                <span class="whitespace-nowrap text-[11px] sm:text-xs lg:text-sm">7,8Km de você</span>
+                            </div>
+                            <button class="shrink-0 rounded-full bg-[#e51b23] px-3 py-2 text-[11px] text-white transition-colors duration-300 hover:bg-[#BE1214] active:bg-[#BE1214] sm:px-4 sm:text-xs lg:px-5 lg:py-2.5 lg:text-sm">Ver detalhes</button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+  </main>
+
+  <script>
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    const iconOpen = document.getElementById("icon-open");
+    const iconClose = document.getElementById("icon-close");
+
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+      iconOpen.classList.toggle("hidden");
+      iconClose.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>

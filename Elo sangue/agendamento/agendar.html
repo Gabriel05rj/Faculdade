@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elo-Sangue | Agendar Doação</title>
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+  <link href="/src/output.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-[#F9ECE5]">
+
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <a href="/index.html" class="flex items-center gap-2 text-2xl font-bold text-[#D70F0F]">
+        <img src="../img/logo_elo_sangue_sem_fundo.png" alt="Logo Elo-Sangue" class="h-8 w-auto">
+        <span>Elo-Sangue</span>
+      </a>
+
+      <ul class="text-2xl hidden md:flex items-center gap-8 text-black font-medium">
+        <li><a href="/index.html" class="hover:text-[#D70F0F] transition">Início</a></li>
+        <li><a href="/hemocentros/hemocentros (1).html" class="hover:text-[#D70F0F] transition">Hemocentros</a></li>
+        <li><a href="/agendamento/agendar.html" aria-current="page" class="aria-[current=page]:text-[#D70F0F] border-b-2 border-[#D70F0F] pb-1 transition">Doar</a></li>
+        <li><a href="#" class="hover:text-[#D70F0F] transition">Dúvidas</a></li>
+      </ul>
+
+      <a href="#" class="hidden md:inline-block bg-[#D70F0F] text-white px-5 py-2 rounded-lg hover:bg-[#7d000c] transition">
+        Entrar
+      </a>
+
+      <button id="menu-btn" class="md:hidden text-black" aria-label="Abrir menu">
+        <svg id="icon-open" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="text-xl hidden md:hidden border-t border-gray-200 bg-white">
+      <ul class="flex flex-col px-4 py-3 gap-1 text-gray-700 font-medium">
+        <li><a href="/index.html" class="block py-2 hover:text-[#D70F0F]">Início</a></li>
+        <li><a href="/agendamento/agendar.html" class="block py-2 text-[#D70F0F] font-semibold">Doar</a></li>
+        <li><a href="/hemocentros/hemocentros (1).html" class="block py-2 hover:text-[#D70F0F]">Hemocentros</a></li>
+        <li><a href="#" class="block py-2 hover:text-[#D70F0F]">Dúvidas</a></li>
+        <li><a href="/Login/index.html" class="block mt-2 text-center bg-[#D70F0F] text-white py-2 rounded-lg hover:bg-[#7d000c]">Entrar</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-8 space-y-8">
+
+    <section>
+      <h1 class="text-2xl md:text-3xl font-bold">Agendar Doação</h1>
+      <p class="text-base md:text-xl text-gray-700 mt-1">Escolha a data e o horário para doar sangue no hemocentro selecionado.</p>
+    </section>
+
+    <div class="grid gap-8 md:grid-cols-2 items-start">
+
+      <!-- Coluna esquerda -->
+      <div class="space-y-8">
+
+        <!-- Hemocentro selecionado -->
+        <a href="#" class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-4 md:p-5 hover:border-[#D70F0F] transition">
+          <div class="shrink-0 w-14 h-14 rounded-full bg-[#fde2e4] flex items-center justify-center text-[#D70F0F]"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+          <div class="flex-1">
+            <p class="text-lg md:text-2xl font-bold">Hemocentro do Rio de Janeiro</p>
+            <p class="text-base md:text-xl text-gray-700">Centro, Rio de Janeiro (RJ)</p>
+          </div>
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </a>
+
+        <!-- Data -->
+        <section>
+          <h2 class="text-xl md:text-2xl font-bold mb-4">Selecione uma data</h2>
+          <div class="bg-white border border-gray-200 rounded-2xl p-4 md:p-5">
+
+            <div class="flex items-center justify-between mb-3">
+              <button id="prev" type="button" aria-label="Mês anterior" class="p-2 rounded-full hover:bg-[#fde2e4] disabled:opacity-30 disabled:hover:bg-transparent">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <span id="mes" class="text-base md:text-xl font-bold"></span>
+              <button id="next" type="button" aria-label="Próximo mês" class="p-2 rounded-full hover:bg-[#fde2e4]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-7 text-center text-sm md:text-base font-semibold text-gray-500 mb-1">
+              <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+            </div>
+            <div id="dias" class="grid grid-cols-7 gap-y-1 text-center text-base md:text-lg"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Coluna direita -->
+      <div class="space-y-8">
+
+        <!-- Horários -->
+        <section>
+          <h2 class="text-xl md:text-2xl font-bold mb-4">Selecione um horário</h2>
+          <div id="horas" class="grid grid-cols-4 gap-2 md:gap-3"></div>
+        </section>
+
+        <!-- Orientações -->
+        <section class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6">
+          <h2 class="text-xl md:text-2xl font-bold mb-3">Orientações para a doação</h2>
+          <ul class="list-disc pl-5 space-y-1 text-base md:text-xl text-gray-700">
+            <li>Esteja em boas condições de saúde.</li>
+            <li>Leve um documento oficial com foto.</li>
+            <li>Esteja alimentado (evite alimentos gordurosos).</li>
+            <li>Tenha entre 16 e 69 anos (menores de 18 com autorização).</li>
+          </ul>
+        </section>
+
+        <!-- Confirmar -->
+        <div>
+          <button id="confirmar" type="button" disabled
+            class="w-full bg-[#D70F0F] hover:bg-[#7d000c] text-white text-lg md:text-xl font-semibold py-3 md:py-4 rounded-full transition disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-[#D70F0F]">
+            Confirmar agendamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="modalConfirmacao" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4"
+     role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <div class="w-full max-w-sm rounded-2xl bg-[#FBEAE4] p-8 text-center">
+      <div class="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-green-500">
+        <svg class="h-12 w-12 text-white" fill="none" stroke="currentColor" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M5 12l5 5L20 7"/>
+        </svg>
+      </div>
+      <h2 id="modalTitulo" class="mt-6 text-2xl font-bold">Agendamento confirmado!</h2>
+      <a href="../index.html"
+        class="mt-8 block rounded-lg bg-red-600 py-2.5 font-semibold text-white hover:bg-red-700">
+        Voltar ao início
+      </a>
+    </div>
+  </div>
+</body>
+</html>
